@@ -47,9 +47,9 @@
       if (env === "dev") {
         this._endpoint = "https://glandularly-postcolon-hiram.ngrok-free.dev";
       } else if (env === "test") {
-        this._endpoint = "https://api-test.pinddpay.com";
+        this._endpoint = "https://sandbox-pay.pinddpay.com";
       } else {
-        this._endpoint = "https://api-prod.pinddpay.com";
+        this._endpoint = "https://openapi.pinddpay.com";
       }
 
       this._initialized = true;
